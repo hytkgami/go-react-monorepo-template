@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+bin/
+tmp/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Go
+backend/tmp/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Database
+*.sql.bak
+
+# Claude Code
+.claude/plans/
+.claude/tasks/

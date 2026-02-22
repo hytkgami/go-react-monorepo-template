@@ -1,0 +1,10 @@
+#!/bin/bash
+set -euo pipefail
+
+INPUT=$(cat)
+FILE_PATH=$(echo "$INPUT" | jq -r '.tool_input.file_path')
+
+# Only run on Go files in backend
+if [[ "$FILE_PATH" == */backend/* ]] && [[ "$FILE_PATH" =~ \.go$ ]]; then
+  gofmt -w "$FILE_PATH" 2>&1 || true
+fi
